@@ -27,6 +27,16 @@ const zh = {
   ],
   experience: [
     {
+      date: "2026/10 – 至今",
+      title: "研究助理（AI 應用開發）",
+      institution: "長庚臨床 AI 取證驗證中心",
+      responsibilities: [
+        "負責院內離線胸部 X 光（CXR）報告文字標註流程的技術研究與程式實作，使用 Python 與 Gemma 4 31B 批次處理英文報告，依醫師制定的規則區分肯定、否定與不確定描述，輸出結構化多標籤 CSV。",
+        "以首輪批次推論的實測耗時為基準，規劃新版分類流程，先以規則處理可判定項目，再交由地端 LLM 判讀未決項目，並規劃分批處理、斷點續跑與進度追蹤。",
+        "規劃以醫師標註為參照的分類驗證，定義逐病徵混淆矩陣與召回率，並搭配報告處理量及模型呼叫比例，比較新版與既有流程。"
+      ]
+    },
+    {
       date: "2026/07 – 2026/09",
       title: "軟體工程師 (Product Developer)",
       institution: "新加坡商鈦坦科技 (Titansoft)",
@@ -197,6 +207,16 @@ const en = {
     }
   ],
   experience: [
+    {
+      date: "Oct 2026 – Present",
+      title: "Research Assistant (AI Application Development)",
+      institution: "Chang Gung Clinical AI Evidence and Validation Center",
+      responsibilities: [
+        "Research and implement an offline annotation workflow for chest X-ray (CXR) reports at the hospital. Use Python and Gemma 4 31B to batch-process English reports, classify findings as present, absent, or uncertain according to physician-defined rules, and export structured multi-label CSV files.",
+        "Use measured runtimes from the initial batch inference run to plan a revised classification workflow that applies rules first and delegates unresolved cases to an on-premises LLM. Plan for batch processing, checkpoint resumption, and progress tracking.",
+        "Plan classification validation against physician annotations. Define per-finding confusion matrices and recall, and use report throughput and the proportion of cases requiring a model call to compare the revised and existing workflows."
+      ]
+    },
     {
       date: "Jul 2026 – Sep 2026",
       title: "Product Developer",

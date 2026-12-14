@@ -59,7 +59,15 @@ const Experience = () => {
                   <span className="block mb-2 text-sm font-bold text-accent">{item.date}</span>
                   <h5 className="text-xl font-bold text-text mb-1">{item.title}</h5>
                   <h6 className="text-sm font-medium text-muted mb-3">{item.institution}</h6>
-                  <p className="text-muted/90 text-sm leading-relaxed">{item.description}</p>
+                  {item.responsibilities ? (
+                    <ul className="list-disc space-y-2 pl-5 text-muted/90 text-sm leading-relaxed">
+                      {item.responsibilities.map((responsibility) => (
+                        <li key={responsibility}>{responsibility}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="text-muted/90 text-sm leading-relaxed">{item.description}</p>
+                  )}
                 </div>
               </div>
             ))}
