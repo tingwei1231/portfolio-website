@@ -18,14 +18,12 @@ try {
   
   execSync('git init', { cwd: distPath, stdio: 'inherit' });
   
-  // Rename the default branch to main
-  execSync('git branch -M main', { cwd: distPath, stdio: 'ignore' });
   execSync('git add -A', { cwd: distPath, stdio: 'inherit' });
   execSync('git commit -m "Auto-deploy via deploy.js"', { cwd: distPath, stdio: 'inherit' });
   
   // Force push to gh-pages branch remotely
   console.log('⬆️ 推送最新版本到 gh-pages 分支...');
-  execSync(`git push -f ${repoUrl} main:gh-pages`, { cwd: distPath, stdio: 'inherit' });
+  execSync(`git push -f ${repoUrl} HEAD:refs/heads/gh-pages`, { cwd: distPath, stdio: 'inherit' });
   
   console.log('✅ 部署成功！您的網站已更新。');
 } catch (error) {
