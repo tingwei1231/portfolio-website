@@ -21,8 +21,7 @@ const zh = {
     {
       date: "2019/09 – 2023/06",
       title: "資訊科學系 學士",
-      institution: "國立臺北教育大學",
-      description: "擔任系學會長，百人聯合迎新總召以及系排球隊隊長。負責統籌大型營隊、分配預算與跨部門溝通，具備高度抗壓性、團隊領導與專案管理能力。"
+      institution: "國立臺北教育大學"
     }
   ],
   experience: [
@@ -37,7 +36,7 @@ const zh = {
       ]
     },
     {
-      date: "2026/07 – 2026/09",
+      date: "2026/07 – 2026/10",
       title: "軟體工程師 (Product Developer)",
       institution: "新加坡商鈦坦科技 (Titansoft)",
       description: "使用 ASP.NET 串接第三方金流服務，搭配 Claude Code 加速開發測試，運用 ELK 於值班期間進行問題排查與監控。"
@@ -47,18 +46,20 @@ const zh = {
       title: "排球賽事負責人",
       institution: "傳承盃排球錦標賽",
       description: "舉辦六屆傳承盃排球錦標賽，負責賽事規劃、隊伍招募、場地安排、裁判排班與賽事進行等相關事宜。"
+    }
+  ],
+  mentorshipAndLeadership: [
+    {
+      date: "2025",
+      title: "程式指導",
+      institution: "高中小論文 (校園最佳路徑)",
+      description: "指導學弟使用 Python 實作 Dijkstra 演算法應用於校園導航，提高新生與訪客尋找教室效率。"
     },
     {
       date: "2024",
       title: "技術合作夥伴",
       institution: "台灣耳鼻喉頭頸外科醫學會",
       description: "協助開發學術演講會雙平台 (iOS/Android) 專屬 APP，提供與會者良好流暢的數位互動體驗。"
-    },
-    {
-      date: "2025",
-      title: "程式指導",
-      institution: "高中小論文 (校園最佳路徑)",
-      description: "指導學弟使用 Python 實作 Dijkstra 演算法應用於校園導航，提高新生與訪客尋找教室效率。"
     },
     {
       date: "2019 – 2023",
@@ -202,8 +203,7 @@ const en = {
     {
       date: "2019/09 – 2023/06",
       title: "B.S. in Computer Science",
-      institution: "National Taipei University of Education",
-      description: "Served as the president of the Student Association, chief coordinator of a 100-person joint orientation camp, and captain of the department's volleyball team. Responsible for organizing large-scale camps, budgeting, and cross-departmental communication. Highly resilient with strong team leadership and project management skills."
+      institution: "National Taipei University of Education"
     }
   ],
   experience: [
@@ -228,18 +228,20 @@ const en = {
       title: "Tournament Director",
       institution: "Volleyball Torch Championship",
       description: "Organized six editions of the Torch Volleyball Championship. Responsible for tournament planning, team recruitment, venue arrangement, referee scheduling, and event execution."
+    }
+  ],
+  mentorshipAndLeadership: [
+    {
+      date: "2025",
+      title: "Technical Mentor",
+      institution: "High School Essay (Optimal Campus Path)",
+      description: "Guided a junior student in using Python to implement Dijkstra's algorithm for campus navigation, improving the efficiency of freshmen and visitors in locating classrooms."
     },
     {
       date: "2024",
       title: "Technical Partner",
       institution: "Taiwan Society of Otorhinolaryngology Head and Neck Surgery",
       description: "Assisted in developing an exclusive dual-platform (iOS/Android) APP for the academic conference, providing attendees with a smooth and responsive digital interactive experience."
-    },
-    {
-      date: "2025",
-      title: "Technical Mentor",
-      institution: "High School Essay (Optimal Campus Path)",
-      description: "Guided a junior student in using Python to implement Dijkstra's algorithm for campus navigation, improving the efficiency of freshmen and visitors in locating classrooms."
     },
     {
       date: "2019 – 2023",
