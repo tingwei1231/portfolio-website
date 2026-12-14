@@ -8,7 +8,7 @@ const Experience = () => {
   const leftSections = [
     { title: lang === 'zh' ? '學歷' : 'Education', Icon: GraduationCap, items: education },
     {
-      title: lang === 'zh' ? '指導、合作與領導' : 'Mentoring, Collaboration & Leadership',
+      title: lang === 'zh' ? '合作經歷' : 'Collaboration & Mentorship',
       Icon: Users,
       items: mentorshipAndLeadership
     }
@@ -57,7 +57,7 @@ const Experience = () => {
           <div className="flex items-center gap-3 mb-8 justify-center md:justify-start">
             <Briefcase className="text-accent" size={28} />
             <h4 className="text-2xl font-bold text-text">
-              {lang === 'zh' ? '工作與賽事經歷' : 'Work & Tournament Experience'}
+              {lang === 'zh' ? '工作經歷' : 'Work Experience'}
             </h4>
           </div>
           <div className="relative border-l-2 border-accent/30 ml-3 md:ml-4">
