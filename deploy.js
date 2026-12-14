@@ -1,4 +1,4 @@
-import { execSync } from 'child_process';
+import { execFileSync, execSync } from 'child_process';
 import { resolve } from 'path';
 
 // Deploy target: GitHub pages
@@ -12,18 +12,26 @@ try {
   
   // 2. Navigate to dist and initialize isolated git repo
   const distPath = resolve('./dist');
+  const runDeployGit = (...args) => {
+    // Trust only this build directory for the duration of the Git command.
+    const safeDirectory = distPath.replaceAll('\\', '/');
+    execFileSync('git', ['-c', `safe.directory=${safeDirectory}`, ...args], {
+      cwd: distPath,
+      stdio: 'inherit'
+    });
+  };
   
   // Create a .nojekyll file to bypass GitHub Pages Jekyll processing for Vite
   execSync('node -e "require(\'fs\').writeFileSync(\'.nojekyll\', \'\')"', { cwd: distPath });
   
-  execSync('git init', { cwd: distPath, stdio: 'inherit' });
+  runDeployGit('init');
   
-  execSync('git add -A', { cwd: distPath, stdio: 'inherit' });
-  execSync('git commit -m "Auto-deploy via deploy.js"', { cwd: distPath, stdio: 'inherit' });
+  runDeployGit('add', '-A');
+  runDeployGit('commit', '--allow-empty', '-m', 'Auto-deploy via deploy.js');
   
   // Force push to gh-pages branch remotely
   console.log('⬆️ 推送最新版本到 gh-pages 分支...');
-  execSync(`git push -f ${repoUrl} HEAD:refs/heads/gh-pages`, { cwd: distPath, stdio: 'inherit' });
+  runDeployGit('push', '-f', repoUrl, 'HEAD:refs/heads/gh-pages');
   
   console.log('✅ 部署成功！您的網站已更新。');
 } catch (error) {
